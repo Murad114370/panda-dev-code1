@@ -1,0 +1,179 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    box-sizing: border-box;
+}
+
+
+/* common class */
+.container {
+    width: 1128px;
+    margin: 0 auto;
+}
+
+.categori-heading, .shoe-heading {
+    font-size: 32px;
+    font-weight: 500px;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+.categori1, .categori2, .categori3 {
+    display: flex;
+    align-items: center;
+    background-color: #FF9C35;
+    color: white;
+    justify-content: space-between;
+    padding: 20px;
+    border-radius: 10px;
+    
+}
+
+.categori1-h3, .categori2-h3, .categori3-h3 {
+    font-weight: bold;
+    font-size: 32px;
+    padding-right: 130px;
+}
+
+.shoe-cards{
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    
+}
+
+#nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+#nav ,#categori, #shoe, #footer {
+    margin-top: 30px;
+    margin-bottom: 60px;
+}
+
+#head {
+    background-color: #FEEAE9;
+    width: 1128px;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+#head-container {
+    display: flex;
+    align-items: center;
+    
+}
+
+#head-content {
+    padding: 50px;
+}
+
+#head-content * {
+    margin-bottom: 20px;
+}
+
+
+
+
+
+.hamburger div {
+    width: 35px;
+    height: 5px;
+    background-color: black;
+    margin: 6px 0;
+}
+
+.head-h1 {
+    font-size: 56px;
+    font-weight: bolder;
+}
+
+.head-p {
+    color: #4E4E4E;
+    line-height: 26px;
+}
+
+.head-d {
+    color: #FF136F;
+    font-size: 36px;
+    font-weight: bolder;
+}
+
+.btn {
+    padding: 10px 40px;
+    border-radius: 5px;
+    border: none;
+    background-color: #FF136F;
+    color: white;
+    font-size: 15px;
+
+}
+
+.btn-shoe {
+    background-color: black;
+}
+
+.head-img img {
+    padding: 40px;
+}
+
+.categori-card {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    
+}
+
+.categori2-color {
+    background-color: #FF136F;
+}
+
+.categori3-color {
+    background-color: blue;
+}
+
+.shoe-card {
+    border: 2px solid #929292;
+    border-radius: 20px;
+    padding: 48px 24px;
+    text-align: center;
+}
+
+.shoe-card * {
+    margin-bottom: 10px;
+}
+
+.footer-content {
+    text-align: center;
+    padding: 140px 240px;
+    background-color: #FFF2F1;
+}
+
+.footer-content * {
+    margin-bottom: 10px;
+}
+
+.footer-h3 {
+    font-size: 28px;
+    font-weight: 500px;
+}
+
+#email {
+    width: 683px;
+    height: 73px;
+    padding: 30px;
+    border-radius: 5px;
+    border: none;
+}
+
+#submit {
+    background-color: #FF136F;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+}
